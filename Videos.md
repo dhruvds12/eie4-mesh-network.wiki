@@ -22,7 +22,7 @@ Below are some videos of the videos from the development of the project. These h
 
 ### Node C videos
 
-[Video](https://dhruvds12.github.io/eie4-mesh-network/videos/field_test_node_C.mp4)
+[Video](https://dhruvds12.github.io/eie4-mesh-network/videos/field_test_node_c.mp4)
 
 
 [Video](https://dhruvds12.github.io/eie4-mesh-network/videos/field_test_nodeB_2.mp4)
