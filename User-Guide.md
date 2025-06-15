@@ -4,6 +4,18 @@ This guide assumes that the nodes have been configured at deployed for informati
 
 
 ***
+## Install and Registration
+This step requires a stable network connection, please complete ASAP. If registration is not complete you will not be able to send or receive user to user messages for security reasons. 
 
-Install the app on an android device with SDK 24 or greater. 
+1. Install the app on an android device with SDK 24 or greater. 
+2. Open the application and tap the profile button the top right
+3. Enter your name and your phone number with country code
+4. Press register
+
+
+
+***
+
+
+
 
