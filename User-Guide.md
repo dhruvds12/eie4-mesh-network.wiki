@@ -1,6 +1,6 @@
 This user guide is focused at end consumers not a developer guide. Please see readme in the component repositories for a more developer friendly setup guide. 
 
-This guide assumes that the nodes have been configured at deployed for information regarding this see: [https://github.com/dhruvds12/eie4-mesh-network/blob/main/README.md](https://github.com/dhruvds12/eie4-mesh-network/blob/main/README.md).
+This guide assumes that the nodes have been configured and deployed for information regarding this see: [https://github.com/dhruvds12/eie4-mesh-network/blob/main/README.md](https://github.com/dhruvds12/eie4-mesh-network/blob/main/README.md).
 
 
 ***
@@ -64,4 +64,13 @@ https://github.com/user-attachments/assets/e2064532-2106-497f-9543-e65a8fc87ec0
 When any node in range has Internet access:
 * Incoming messages from outside the mesh are delivered via the gateway.
 * You may contact remote users over the global network.
+
+For each chat, you can override the default route—mesh or gateway—via the chat settings. By
+ default, the app chooses the routing method corresponding to the last received message.
+
+## Disconnecting and Mobility 
+1. To end your session tap disconnect in the app.
+2. If registered the node will cache undelivered messages on your behalf. 
+3. Upon connecting to a different node cache messages will be re routed automatically. This process can result in dropped packets as ACKs are not honored.
+4. For relocation over 3 km it is suggested to check in at intermediate nodes to prevent message loss as the network will not recover messages if you have moved more than 5 hops (this is configurable and depends on the deployment settings)
 
