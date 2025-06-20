@@ -4,3 +4,15 @@ The setup involved a node indoors as the transmitter which polled the [World Tim
 
 ## Map of Node placement:
 ![Map of Node](https://github.com/user-attachments/assets/4ddea28b-0915-422c-bad2-aed5d163a345)
+
+## Videos
+
+### Node B
+https://github.com/user-attachments/assets/e64edf91-fa0f-4b07-92dd-2c3db9f836bf
+
+### Node C
+
+https://github.com/user-attachments/assets/ee54706b-a5b4-4b17-8966-3e16e4b3f5fc
+
+https://github.com/user-attachments/assets/2e3b3385-2e5b-4742-abb1-67621a27b442
+
